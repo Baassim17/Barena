@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 
-import { BarenaShell } from "@/components/BarenaShell";
+import { RivageShell } from "@/components/RivageShell";
 
 type CloneData = {
   htmlAttrs: Record<string, string>;
@@ -26,5 +26,5 @@ function getCloneData(): CloneData {
 
 export default function Home() {
   const clone = getCloneData();
-  return <BarenaShell clone={clone} />;
+  return <RivageShell clone={clone} />;
 }

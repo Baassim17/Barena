@@ -2,26 +2,26 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.barenagolf.com"),
-  title: "Barena ouvre bientôt à Bordeaux",
+  metadataBase: new URL("https://www.rivagegolf.com"),
+  title: "Rivage is opening soon in Bordeaux",
   description:
-    "Golf réinventé, cuisine généreuse et ambiance festive : un lieu unique pour jouer et partager.",
+    "Reinvented golf, generous food, and a festive atmosphere: a one-of-a-kind place to play and connect.",
   alternates: {
-    canonical: "https://www.barenagolf.com",
+    canonical: "https://www.rivagegolf.com",
   },
   openGraph: {
-    title: "Barena ouvre bientôt à Bordeaux",
+    title: "Rivage is opening soon in Bordeaux",
     description:
-      "Golf réinventé, cuisine généreuse et ambiance festive : un lieu unique pour jouer et partager.",
+      "Reinvented golf, generous food, and a festive atmosphere: a one-of-a-kind place to play and connect.",
     type: "website",
-    url: "https://www.barenagolf.com",
+    url: "https://www.rivagegolf.com",
     images: ["/mirror/barenagolf.com/cdn.prod.website-files.com/68ca6d6c3eb41e4b50e35304/68e793779be573b5527f56ed_og_image_2.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Barena ouvre bientôt à Bordeaux",
+    title: "Rivage is opening soon in Bordeaux",
     description:
-      "Golf réinventé, cuisine généreuse et ambiance festive : un lieu unique pour jouer et partager.",
+      "Reinvented golf, generous food, and a festive atmosphere: a one-of-a-kind place to play and connect.",
     images: ["/mirror/barenagolf.com/cdn.prod.website-files.com/68ca6d6c3eb41e4b50e35304/68e793779be573b5527f56ed_og_image_2.png"],
   },
   icons: {
@@ -40,7 +40,7 @@ export default function RootLayout({
     <html
       lang="fr"
       className="h-full w-mod-js"
-      data-wf-domain="www.barenagolf.com"
+      data-wf-domain="www.rivagegolf.com"
       data-wf-page="68ca6d6d3eb41e4b50e35325"
       data-wf-site="68ca6d6c3eb41e4b50e35304"
     >

@@ -10,7 +10,7 @@ type CloneData = {
   inlineBodyScripts: string[];
 };
 
-export function BarenaShell({ clone }: { clone: CloneData }) {
+export function RivageShell({ clone }: { clone: CloneData }) {
   return (
     <>
       {clone.stylesheets.map((href) => (
